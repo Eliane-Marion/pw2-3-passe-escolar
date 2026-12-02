@@ -1,5 +1,8 @@
-CREATE DATABASE Passe_Escolar
-USE Passe_Escolar
+CREATE DATABASE EscolaDB;
+GO
+
+USE EscolaDB;
+GO
 
 CREATE TABLE Carteirinha(
 Id BIGINT IDENTITY(1,1) PRIMARY KEY,
@@ -9,4 +12,6 @@ Linha_onibus VARCHAR(40) NOT NULL,
 Data_solicitacao DATE NOT NULL,
 Data_retirada_prevista DATE,
 Status VARCHAR(25) NOT NULL
-)
+);
+GO
+
